@@ -1,0 +1,72 @@
+# Core NLP & ML Libraries
+torch>=2.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+tokenizers>=0.15.0
+sentencepiece>=0.1.99
+accelerate>=0.24.0
+
+# Traditional NLP
+nltk>=3.8.1
+spacy>=3.7.0
+gensim>=4.3.2
+
+# Embeddings & Similarity
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+
+# Evaluation Metrics
+evaluate>=0.4.1
+rouge-score>=0.1.2
+sacrebleu>=2.3.1
+bert-score>=0.3.13
+
+# Machine Learning
+scikit-learn>=1.3.0
+scipy>=1.11.0
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Fine-tuning & PEFT
+peft>=0.6.0
+trl>=0.7.4
+bitsandbytes>=0.41.0
+
+# Production Serving
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.4.0
+httpx>=0.25.0
+
+# Monitoring & Metrics
+prometheus-client>=0.18.0
+
+# Experiment Tracking
+mlflow>=2.8.0
+wandb>=0.16.0
+
+# Hyperparameter Optimization
+optuna>=3.4.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.1
+
+# Optional: Advanced Serving (uncomment if needed)
+# vllm>=0.2.0
+# triton>=2.1.0
+
+# Optional: Distributed Training (uncomment if needed)
+# deepspeed>=0.12.0
+# fairscale>=0.4.13
+
+# Development Tools (optional)
+# pytest>=7.4.0
+# black>=23.10.0
+# ruff>=0.1.0
+# mypy>=1.6.0
