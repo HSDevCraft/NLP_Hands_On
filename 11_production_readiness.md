@@ -659,10 +659,10 @@ class DistillationTrainer:
 
 ## 5. CI/CD for ML Systems
 
-### GitHub Actions Workflow
+### GitHub Actions Workflow Example
 
 ```yaml
-# .github/workflows/nlp_ci_cd.yml
+# Example .github/workflows/nlp_ci_cd.yml
 
 name: NLP Model CI/CD
 
